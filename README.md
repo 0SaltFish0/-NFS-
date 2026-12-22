@@ -1,7 +1,7 @@
 # NFS 2015 Chase Cam（异环 / NTE）
 
 用 NFS 2015 的 Action Camera 替换异环的驾驶追车视角，并在漂移时提供前轮视觉反打。
-本构建适配 **NTE 1.6.8 + Anomaly 3.2.1**，版本 **2.2.2**。
+本构建适配 **NTE 1.6.8 + Anomaly 3.2.1**，版本 **2.2.3**。
 
 ## 在 Anomaly 内安装（第三方插件源，推荐）
 
@@ -21,7 +21,7 @@
 
 ## 手动 / 一键安装（备用）
 
-1. 下载仓库里的 `Nfs2015ChaseCam-2.2.2-nte168.zip`；
+1. 下载仓库里的 `Nfs2015ChaseCam-2.2.3-nte168.zip`；
 2. 完整解压到一个文件夹，双击 `安装-NFS2015追逐镜头.bat`：
    脚本会自动定位异环目录、备份旧文件、清理旧 ID 插件、复制并启用本插件；
 3. 或手动把 `plugin.dll`、`manifest.json`、`locales` 解压到
@@ -49,11 +49,12 @@
 - 所有滑条带数值输入框，可点击输入精确值；
 - 明确“转弯视角拖拽”设置（镜头弹簧 → 转弯视角拖拽，原“正常偏航弹簧”）；
 - **2.2.2**：修复位置弹簧在高弹簧值（如 24.7）与游戏相机更新率（约 18–25 Hz）下数值发散、镜头飞到数百米甚至数百万米外的问题；改用闭式临界阻尼积分，任意步长稳定（详见 `RELEASE-NOTES-2.1.8.md`）。
+- **2.2.3**：修复 2.2.2 的 manifest.json 描述超过 Anomaly 插件清单 schema 的 512 字符上限、导致插件列表显示“包已拒绝”的问题（详见 RELEASE-NOTES-2.1.8.md）。
 
-更多内容见 `使用说明.md` 与 `Nfs2015ChaseCam-2.2.2-nte168.zip` 内的说明。
+更多内容见 `使用说明.md` 与 `Nfs2015ChaseCam-2.2.3-nte168.zip` 内的说明。
 
 ## 来源与许可
 
 - 原作者：RobinEatCorn（原仓库 `RobinEatCorn/Anomaly-nfs19-cam`，已归档）
-- 许可：**AGPL-3.0-only**；源码见仓库里的 `Nfs2015ChaseCam-2.2.2-nte168-source.zip` 与 `LICENSE`
+- 许可：**AGPL-3.0-only**；源码见仓库里的 `Nfs2015ChaseCam-2.2.3-nte168-source.zip` 与 `LICENSE`
 - 本构建为第三方社区适配，游戏或 Anomaly 更新后可能被版本门禁拒绝。
